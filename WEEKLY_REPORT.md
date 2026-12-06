@@ -1,7 +1,7 @@
 # Weekly Learning Report
 
-**Generated:** 2026-11-29 20:03 UTC
-**Period:** 2026-11-22 to 2026-11-29
+**Generated:** 2026-12-06 20:03 UTC
+**Period:** 2026-11-29 to 2026-12-06
 
 ## KPI Dashboard
 
