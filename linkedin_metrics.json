@@ -1,11 +1,5 @@
 [
   {
-    "recorded_at": "2026-09-15T07:07:40.500685+00:00",
-    "follower_count": 0,
-    "connection_count": 0,
-    "post_metrics": []
-  },
-  {
     "recorded_at": "2026-09-16T07:07:53.712457+00:00",
     "follower_count": 0,
     "connection_count": 0,
@@ -535,6 +529,12 @@
   },
   {
     "recorded_at": "2026-12-13T07:03:34.771018+00:00",
+    "follower_count": 0,
+    "connection_count": 0,
+    "post_metrics": []
+  },
+  {
+    "recorded_at": "2026-12-14T07:15:32.963514+00:00",
     "follower_count": 0,
     "connection_count": 0,
     "post_metrics": []
